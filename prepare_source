@@ -1,4 +1,7 @@
 import_src src
 pkg=gardenlinux-update
 version=0.10
-version_suffix=gl0~bp2150
+version_suffix=gl1~bp2150
+
+add_sbom "$dir/src" "" "gardenlinux-update" "$version" "application"
+
